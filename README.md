@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi, I'm Isha Jadhav 👋
 
-<!--
-**ishajadhav-dev/ishajadhav-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring Software Engineer with hands-on experience in programming, data structures, algorithms, full stack development.
+I am passionate about understanding software internals, solving real-world problems and developing efficient software applications.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Programming Languages:**
+- C 
+- C++
+- Java
+- Python
+- JavaScript
+- SQL
+
+**Web Technologies:**
+- HTML
+- CSS
+- JavaScript
+- REST API
+
+**Frameworks and Libraries:**
+- Spring Boot
+- Spring Data JPA
+- Spring Data MongoDB
+- Hibernate
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- PyTorch
+
+**Databases:**
+- MySQL
+- MongoDB
+
+**Development Tools:**
+- Git
+- GitHub
+- IntelliJ IDEA
+- Visual Studio Code
+- Postman
+- Maven
+- Jupyter Notebook
+
+**Technical Domains:**
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Full Stack Development
+
+**Currently Exploring:**
+- System Design
+- Software Automation
+- Machine Learning
+- Generative AI
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+
+
