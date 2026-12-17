@@ -56,4 +56,8 @@ I am passionate about understanding software internals, solving real-world probl
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
 
+## Connect With Me
 
+- **LinkedIn:** [Isha Jadhav](https://linkedin.com/in/isha-jadhav-863888258)
+- **GitHub:** [ishajadhav-dev](https://github.com/ishajadhav-dev)
+- **Email:** ishajadhav248@gmail.com
